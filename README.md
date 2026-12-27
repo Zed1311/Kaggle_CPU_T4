@@ -52,16 +52,7 @@ SNN dùng DPES θ = 2. Giá trị là trung bình ± độ lệch chuẩn mẫu 
 - **So với Colab Tesla T4 (seed 42):** Best Epoch = 9, VTH1/2 = 134/287 và Acc / Macro-F1 trên Validation, Test_DS2, Test_Full trùng với số trong báo cáo Colab (PyTorch 2.14.1+cu130).
 - **So với SPEC v3.0 (RTX 4060, 5 seed 42, 100, 2026, 7, 99):** Test_Full Macro-F1 65,28 ± 1,91 so với 65,03 ± 2,20; Accuracy 90,01 ± 1,92 so với 91,60 ± 0,79. Hai bộ seed khác nhau.
 
-## 5. Biểu đồ lịch sử train (SNN)
 
-### Seed 0
-![Seed 0](report4seed_trainning/snn_s0_report/training_history.png)
 
-### Seed 1
-![Seed 1](report4seed_trainning/snn_s1_report/training_history.png)
 
-### Seed 2
-![Seed 2](report4seed_trainning/snn_s2_report/training_history.png)
 
-### Seed 42
-![Seed 42](report4seed_trainning/snn_s42_report/training_history.png)
